@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muhammad's Portfolio — Future AI Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">DEVBOY</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link" data-text="HOME">HOME</a></li>
+      <li><a href="#about" class="nav-link" data-text="ABOUT">ABOUT</a></li>
+      <li><a href="#skills" class="nav-link" data-text="SKILLS">SKILLS</a></li>
+      <li><a href="#goals" class="nav-link" data-text="GOALS">GOALS</a></li>
+      <li><a href="#contact" class="nav-link" data-text="CONTACT">CONTACT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">ONLINE</span>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag reveal">// INITIALIZING SYSTEM...</div>
+      <h1 class="hero-title reveal">
+        <span class="line1">Hussain</span>
+        <span class="line2">THE <span class="accent">WEB DEV</span></span>
+        <span class="line3">& FUTURE <span class="accent">AI ENGINEER</span></span>
+      </h1>
+      <p class="hero-sub reveal">
+        15 years old · 9th Grade · Lahore, Pakistan<br/>
+        Building the web today. Building JARVIS tomorrow.
+      </p>
+      <div class="hero-btns reveal">
+        <a href="#goals" class="btn btn-primary">
+          <span>MY MISSION</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="#skills" class="btn btn-secondary">VIEW SKILLS</a>
+      </div>
+
+      <!-- HUD Stats -->
+      <div class="hud-stats reveal">
+        <div class="hud-item">
+          <div class="hud-val" data-count="15">0</div>
+          <div class="hud-label">AGE</div>
+        </div>
+        <div class="hud-item">
+          <div class="hud-val" data-count="9">0</div>
+          <div class="hud-label">GRADE</div>
+        </div>
+        <div class="hud-item">
+          <div class="hud-val" data-count="100">0</div>
+          <div class="hud-label">% MOTIVATED</div>
+        </div>
+        <div class="hud-item">
+          <div class="hud-val" data-count="1">0</div>
+          <div class="hud-label">BIG DREAM</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating AI orb -->
+    <div class="hero-orb">
+      <div class="orb-core"></div>
+      <div class="orb-ring ring1"></div>
+      <div class="orb-ring ring2"></div>
+      <div class="orb-ring ring3"></div>
+      <div class="orb-text">AI</div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about" id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">ABOUT <span class="accent">ME</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card card-reveal">
+        <div class="card-icon">🧠</div>
+        <h3>WHO I AM</h3>
+        <p>A 15-year-old from Lahore, Pakistan, currently in 9th grade — and already on a mission to become a full-stack web developer and AI engineer. I don't just dream, I build.</p>
+      </div>
+      <div class="about-card card-reveal" style="animation-delay:0.15s">
+        <div class="card-icon">🌍</div>
+        <h3>WHERE I'M FROM</h3>
+        <p>Lahore, Pakistan — the city of gardens and heart. Pakistan is producing world-class tech talent, and I'm proud to be next in line.</p>
+      </div>
+      <div class="about-card card-reveal" style="animation-delay:0.3s">
+        <div class="card-icon">💡</div>
+        <h3>MY PHILOSOPHY</h3>
+        <p>Start early. Learn fast. Build things. Every great engineer started exactly where I am — with curiosity, a screen, and an unstoppable hunger to create.</p>
+      </div>
+    </div>
+
+    <!-- Terminal block -->
+    <div class="terminal card-reveal">
+      <div class="terminal-header">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">system_info.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></p>
+        <p class="t-output">Muhammad — 15yo, Lahore 🇵🇰</p>
+        <p><span class="t-prompt">$</span> <span class="t-cmd">cat current_status.txt</span></p>
+        <p class="t-output">Learning HTML, CSS, JavaScript every single day.</p>
+        <p><span class="t-prompt">$</span> <span class="t-cmd">cat dream.txt</span></p>
+        <p class="t-output">Build a JARVIS-like AI voice assistant using Python + AI.</p>
+        <p><span class="t-prompt">$</span> <span class="t-cmd">echo $motivation</span></p>
+        <p class="t-output typing">Limitless. Cannot be stopped. Will not be stopped. <span class="cursor-blink">█</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section skills" id="skills">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">MY <span class="accent">SKILLS</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-block card-reveal">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML5</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="70">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">70%</span>
+        </div>
+        <p>Structure of the web. The bones of every page.</p>
+      </div>
+
+      <div class="skill-block card-reveal" style="animation-delay:0.1s">
+        <div class="skill-icon">🎨</div>
+        <h3>CSS3</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="60">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">60%</span>
+        </div>
+        <p>Making things beautiful. Animations, layouts, design.</p>
+      </div>
+
+      <div class="skill-block card-reveal" style="animation-delay:0.2s">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="40">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">40%</span>
+        </div>
+        <p>Currently mastering JS to make the web come alive.</p>
+      </div>
+
+      <div class="skill-block card-reveal locked" style="animation-delay:0.3s">
+        <div class="skill-icon">🐍</div>
+        <h3>Python <span class="coming-soon">NEXT</span></h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="0">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">SOON</span>
+        </div>
+        <p>Next language — the key to AI, ML, and building JARVIS.</p>
+      </div>
+
+      <div class="skill-block card-reveal locked" style="animation-delay:0.4s">
+        <div class="skill-icon">🤖</div>
+        <h3>AI / ML <span class="coming-soon">DREAM</span></h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="0">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">UNLOCKING</span>
+        </div>
+        <p>The endgame. Neural networks, voice AI, the works.</p>
+      </div>
+
+      <div class="skill-block card-reveal" style="animation-delay:0.5s">
+        <div class="skill-icon">🔥</div>
+        <h3>Passion</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" data-width="100">
+            <div class="skill-fill"></div>
+          </div>
+          <span class="skill-pct">100%</span>
+        </div>
+        <p>The most important skill. Always maxed out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOALS SECTION -->
+  <section class="section goals" id="goals">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">MY <span class="accent">ROADMAP</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item card-reveal active">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-phase">PHASE 1 — NOW</div>
+          <h3>Master Web Development</h3>
+          <p>HTML → CSS → JavaScript → React. Become a full-stack web developer. Build real projects, real websites, real skills.</p>
+          <div class="tl-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item card-reveal" style="animation-delay:0.2s">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-phase">PHASE 2 — COMING</div>
+          <h3>Conquer Python</h3>
+          <p>Dive deep into Python — the language of AI. Learn automation, data, algorithms. Build scripts that think.</p>
+          <div class="tl-tags">
+            <span>Python</span><span>NumPy</span><span>APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item card-reveal" style="animation-delay:0.4s">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-phase">PHASE 3 — THE DREAM</div>
+          <h3>Build My Own JARVIS 🤖</h3>
+          <p>Create a real AI voice assistant — like JARVIS from Iron Man. Voice recognition, natural language, smart responses. My own Charles AI.</p>
+          <div class="tl-tags">
+            <span>AI</span><span>ML</span><span>NLP</span><span>Voice</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item card-reveal" style="animation-delay:0.6s">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-phase">PHASE 4 — LEGACY</div>
+          <h3>Change Pakistan's Tech Scene</h3>
+          <p>Inspire the next generation. Build products that matter. Put Lahore on the global tech map. Be the engineer Pakistan is proud of.</p>
+          <div class="tl-tags">
+            <span>Entrepreneurship</span><span>Innovation</span><span>Pakistan 🇵🇰</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JARVIS DREAM SECTION -->
+  <section class="section jarvis" id="jarvis">
+    <div class="jarvis-inner card-reveal">
+      <div class="jarvis-orb">
+        <div class="j-ring j-ring1"></div>
+        <div class="j-ring j-ring2"></div>
+        <div class="j-ring j-ring3"></div>
+        <div class="j-core">
+          <span>J</span>
+        </div>
+      </div>
+      <div class="jarvis-text">
+        <div class="jarvis-tag">// THE ULTIMATE GOAL</div>
+        <h2>Building <span class="accent">CHARLES AI</span></h2>
+        <p>Just like Tony Stark had JARVIS, I will build my own AI voice assistant. Not a dream — a plan. Web dev is step one. Python is step two. AI is the destination.</p>
+        <div class="jarvis-quote">
+          <span>"The day I can say 'Hey Charles' and it talks back — that's the day I win."</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">GET IN <span class="accent">TOUCH</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info card-reveal">
+        <p class="contact-intro">I'm 15, from Lahore, and I'm building my future one line of code at a time. Want to connect, collaborate, or just say hi? Reach out!</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <span>Lahore, Punjab, Pakistan</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🎓</span>
+            <span>9th Grade Student</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">💻</span>
+            <span>Aspiring Web Dev & AI Engineer</span>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-btn">GitHub</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">Twitter/X</a>
+        </div>
+      </div>
+
+      <form class="contact-form card-reveal" style="animation-delay:0.2s" onsubmit="handleForm(event)">
+        <div class="form-group">
+          <label>YOUR NAME</label>
+          <input type="text" placeholder="Tony Stark" required />
+        </div>
+        <div class="form-group">
+          <label>YOUR EMAIL</label>
+          <input type="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>MESSAGE</label>
+          <textarea rows="4" placeholder="Hey Muhammad, let's build something amazing..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">
+          <span>SEND MESSAGE</span>
+          <div class="btn-glow"></div>
+        </button>
+        <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">Hussain</span>
+        <span class="logo-bracket">]</span>
+      </div>
+      <p class="footer-quote">"Every expert was once a beginner. Every pro was once an amateur." — Pakistan's Future AI Engineer 🇵🇰</p>
+      <p class="footer-copy">© 2026 Muhammad · Built with HTML, CSS & JavaScript · Dreaming in Python</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
